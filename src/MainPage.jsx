@@ -88,6 +88,7 @@ export default function MainPage () {
       formData.append ("image", file);
 
       const response = await axios.post (
+<<<<<<< HEAD
         "https://swagro-7305.onrender.com/detect",
         formData
       );
@@ -116,6 +117,30 @@ export default function MainPage () {
       setLoading(false);
     }
   };
+=======
+        "https://<region>-swagro-7305.cloudfunctions.net/detectPlant",
+        formData
+      );
+
+    console.log (response.data);
+
+    const prediction = response.data [0];
+
+    setDisease (prediction.label);
+    setConfidence ((prediction.score * 100).toFixed (2) + "%");
+    setRecommendation ("Further inspection is recommended.");
+
+    setResultReady (true);
+  } 
+  
+  catch (error) {
+    console.error (error);
+    alert ("Unable to analyze image.");
+  }
+
+  setLoading (false);
+};
+>>>>>>> 878ff4a025f5e1ef9c5626697d6eedf9f4ff92df
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">

@@ -1,10 +1,18 @@
 {
+<<<<<<< HEAD
   "name": "swagro-backend",
   "version": "1.0.0",
+=======
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+>>>>>>> 878ff4a025f5e1ef9c5626697d6eedf9f4ff92df
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
+<<<<<<< HEAD
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.18.2",
@@ -13,3 +21,18 @@
     "sharp": "^0.33.0"
   }
 }
+=======
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.21",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0",
+    "onnxruntime-node": "^1.27.0",
+    "sharp": "^0.35.3"
+  }
+}
+>>>>>>> 878ff4a025f5e1ef9c5626697d6eedf9f4ff92df
